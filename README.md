@@ -1,49 +1,68 @@
 # Théophile Faure
 
-**Développeur passionné par l'intelligence articielle, les jeux de société et le bas niveau.**
+**Research-oriented computer scientist** focusing on **quantum compilation**, **machine learning**, and **low-level algorithmic optimization**.
 
-Je suis un développeur spécialisé en **C/C++** et **Python**, avec une forte appétence pour tout ce qui touche au bas niveau (assembleur, reverse engineering et optimisation). 
-Je me passionne aussi pour l'intelligence artificielle dans tous ses aspects (simple rétropropagation de gradient, algorithmes génétiques, agents IA sur Ollama, algorithmes minmax...).
-J'essaie notamment de l'appliquer à la création d'IA pour jeux de sociétés.
-Mon approche est guidée par la curiosité et le plaisir de tout comprendre et tout recoder moi-même.
+I work primarily in **C/C++** and **Python**, combining mathematical foundations with hardware-aware engineering. My projects sit at the intersection of theoretical algorithms and bare-metal performance — from quantum circuit optimization and information-theoretic solvers to hand-coded neural heuristics and real-time physical simulations.
 
 ---
 
-## 🔧 Mes Compétences
-- **Langages** : C, C++, Python, ASM Intel x86, Java...
-- **Domaines** : Mathématiques appliquées et fondamentales, Informatique, IA...
-- **Outils** : SFML, Git, CLion, VS2022...
-- **Passions** : Jeux de société, Bas niveau...
+## Research Interests
+
+- **Quantum Computing:** Hardware-aware compilation, topology constraints, qubit mapping & routing, ZX-calculus circuit optimization.
+- **Artificial Intelligence & Game Theory:** Game-tree search, neural evaluation heuristics, combinatorial game AI.
+- **Algorithms, Simulation & Systems:** Information theory, collective motion / multi-agent simulation, low-level performance engineering (C/C++, Intel x86 Assembly).
 
 ---
 
-## 🎮 Mes Projets
-### 1. **IA pour l'Othello**
-Un programme conçu pour développer différentes IA pour jouer à l'Othello.
-Il combine du machine learning avec des algorithmes d'exploration d'arbre des possibilités.
-Ce projet me permet de tester mes différentes idées et de les mettre en pratique afin d'obtenir des résultats concrets
-🔗 [Lien vers le projet](https://github.com/TheophileFaure/AIthello)
+## Selected Projects
 
+### 1. FYCH — Hardware-Aware Quantum Compiler
+*Python · Year-long team research project (PSC, team of 4) · Supervised by Thomas Ayral* · [Repository](https://github.com/TOMgrec/FYCH)
 
-### 2. **Bibliothèque C pour le ML**
-Une bibliothèque minimaliste qui implémente en C les algorithmes de rétropropagation de gradient sur des réseaux de neurones.
-Je l'utilise principalemant pour mon projet d'IA en Othello.
-Une version en C++ est en développement.
-🔗 [Lien vers le projet](https://github.com/TOMgrec/AIthello/tree/main/src/nl)
-
-### 3. **Solveur de MasterMind**
-Un programme qui permet de générer la suite de coup optimale pour trouver un code MasterMind.
-Pour ce faire, le programme cherche à chaque coup à maximiser l'information de Shannon.
-🔗 [Lien vers le projet](https://github.com/TheophileFaure/Mastermind-Solver)
-
-### 4. **SFUI**
-Une bibliothèque GUI pour la SFML. 
-Le projet est en pause et a connu de nombreuses itérations.
+Built **FYCH**, a modular, hardware-aware quantum compiler implementing gate decomposition, qubit mapping and routing, and ZX-calculus simplification.
+- Reduced **CX gate count by ~10%** compared to Qiskit across the full pipeline (at the cost of higher compilation runtime).
+- Focused on **hardware topology constraints**, designing **DIST**, a new routing/mapping algorithm achieving a **500× speedup** over HAIL while maintaining comparable compilation performance.
 
 ---
 
-## 💡 Ma Philosophie
-- **Apprendre en recodant** : J’aime comprendre les choses en profondeur en les réimplémentant moi-même.
-- **Optimisation et bas niveau** : Je privilégie les solutions efficaces et proches du matériel, même si cela demande plus de travail.
-- **Partage et collaboration** : Mes projets sont open source et j'aime partager mes idées avec les autres.
+### 2. AIthello — Othello AI with Hand-Coded Neural Heuristic
+*C++ / C* · [Repository](https://github.com/TOMgrec/AIthello)
 
+Experimental platform for designing and evaluating Othello-playing AI agents combining **game-tree search** with machine learning.
+- Features an evaluation heuristic powered by a **hand-coded neural network** implemented from scratch (without external ML frameworks), providing full low-level control over memory layout and inference overhead during search.
+
+---
+
+### 3. Mastermind Solver — Information-Theoretic Strategy Generator
+*C* · [Repository](https://github.com/TOMgrec/Mastermind-Solver)
+
+Exact solver that generates an optimal decision strategy to break any Mastermind code in the minimum number of turns.
+- Formulates move selection via **information theory**, choosing at every step the query that maximizes **Shannon information gain** over the remaining candidate space.
+
+---
+
+### 4. FBVaS — Realistic Fish School Simulation & 3D Visualization
+*Real-time 3D Simulation & Rendering · Team project with Thomas Marucheau de Chanaud* · [Repository](https://github.com/TOMgrec/FBVaS)
+
+Real-time 3D simulation and physically inspired visualization of fish schooling behavior in an underwater environment.
+- **Collective Dynamics & Avoidance:** Multi-agent flocking model governed by tunable **repulsion, alignment, and attraction** rules, physical constraints (**weight, drag, maximum speed**, stochasticity), and 3D **terrain and obstacle avoidance** (seabed and shipwrecks).
+- **Underwater Light Simulation:** Realistic underwater optics including water-surface refraction (Snell's window), depth-dependent water fog and light attenuation, and a configurable lighting model (ambient, diffuse, specular).
+- **Interactive Exploration:** Real-time control interface allowing live tuning of both behavioral physics and rendering parameters.
+
+---
+
+## Technical Stack
+
+| Area | Details |
+| :--- | :--- |
+| **Languages** | C, C++, Python, Intel x86 Assembly, Java |
+| **Domains** | Quantum Compilation, Machine Learning, Applied & Fundamental Mathematics, Game-Tree Search, Physical Simulation |
+| **Systems & Tools** | Low-level Optimization, Reverse Engineering, Git, SFML, CLion, Visual Studio |
+
+---
+
+## Research Philosophy
+
+- **First-principles implementation:** Rebuilding core systems from scratch (compilers, neural networks, exact solvers, simulations) to master their mathematical and computational bottlenecks.
+- **Hardware-aware engineering:** Designing algorithms close to underlying physical and architectural constraints — from classical CPU/memory budgets to quantum qubit topologies.
+- **Open science:** Sharing clean, reproducible code and experimental results.
